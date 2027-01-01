@@ -1,0 +1,8 @@
+{
+  "appId": "com.yuzun9881.turkiyepenalti",
+  "appName": "Türkiye Penaltı",
+  "webDir": "www",
+  "server": {
+    "androidScheme": "https"
+  }
+}
